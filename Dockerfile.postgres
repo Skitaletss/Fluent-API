@@ -1,0 +1,12 @@
+FROM postgres:15-alpine
+
+ENV POSTGRES_USER=fluentuser
+ENV POSTGRES_PASSWORD=fluentpass123
+ENV POSTGRES_DB=FluentAPI
+
+ENV LANG=en_US.utf8
+
+EXPOSE 5432
+
+VOLUME ["/var/lib/postgresql/data"]
+

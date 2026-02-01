@@ -1,0 +1,30 @@
+# Ігноруємо непотрібні файли при збірці Docker образу
+
+# Папки збірки та публікації
+**/bin/
+**/obj/
+**/out/
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Бекапи
+*.bak
+
+# NuGet пакети
+*.nupkg
+*.snupkg
+.nuget/
+
+# Інші
+.git/
+.gitignore
+*.md
+LICENSE
